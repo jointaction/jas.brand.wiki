@@ -15,7 +15,7 @@ For example:
 
 45-90°------------------------------- [ ]minutes
 
-< 90°------------------------------- [ ]minutes
+ < 90°------------------------------- [ ]minutes
 ```
 
 This manual entry will bypass the gray sensor data interpreters in the overview diagram below and feed directly into the red “Repetitive and sustained risk component blocks”. This means that all other operations of the system are consistent, it’s just that the source of the risk component blocks is a person observing instead of the sensors observing.
