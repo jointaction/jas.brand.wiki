@@ -7,6 +7,7 @@ This is intended to be solely a fallback option for situations where the sensor 
 After capturing a video-only assessment, or converting an existing assessment to video-only, a slightly different “Extra input” screen will be presented.
 An additional tab will be present on the “Extra information” modal called “Risk components” (or perhaps abbreviated to rx components, components, or similar). 
 This tab will have an interface somewhat similar to the detailed data entry: All of the risk components (with degrees) contributing to the assessment would be listed with time input for repetitive or sustained periods.
+
 For example:
 ## Repetitive & sustained
 ### Bend forward
